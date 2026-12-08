@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de la persona Usuaria</title>
+    <!-- Enlace al archivo CSS -->
+    <link rel="stylesheet" href="./css/R3_U2_estilo.css">
+</head>
+<body>
+    <form id="formulario">
+        <h1>Registro de la persona Usuaria</h1>
+        <div class="campo">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required>
+        </div>
+        <div class="campo">
+            <label for="apellido">Apellido:</label>
+            <input type="text" id="apellido" name="apellido" required>
+        </div>
+        <div class="campo">
+            <label for="correo">Correo Electrónico:</label>
+            <input type="email" id="correo" name="correo" required>
+        </div>
+        <div class="campo">
+            <label for="password">Contraseña:</label>
+            <input type="password" id="password" name="password" required>
+        </div>
+        <div class="campo">
+            <label for="descripcion">Descripción personal:</label>
+            <textarea id="descripcion" name="descripcion"
+            placeholder="Escribe una breve descripción sobre ti..."></textarea>
+        </div>
+
+        <div class="campo">
+            <label>Intereses:</label>
+
+            <div class="intereses">
+                <label>
+                    <input type="checkbox" name="intereses" value="Tecnologia">
+                    Tecnología
+                </label>
+
+                <label>
+                    <input type="checkbox" name="intereses" value="Arte">
+                    Arte
+                </label>
+                <label>
+                    <input type="checkbox" name="intereses" value="Deporte">
+                    Deporte
+                </label>
+            </div>
+        </div>
+        <button type="submit">Registrarse</button>
+    </form>
+</body>
+</html>

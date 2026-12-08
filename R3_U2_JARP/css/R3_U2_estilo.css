@@ -1,0 +1,87 @@
+
+/* Selector de elemento */
+body {
+    font-family: Arial, sans-serif;
+    background-color: whitesmoke;
+    color: black;
+    margin: 0;
+    padding: 30px;
+}
+
+/* Selector de ID */
+#formulario {
+    background-color: white;
+    width: 400px;
+    margin: auto;
+    padding: 25px;
+    border: 2px solid skyblue;
+    border-radius: 12px;
+}
+
+/* Estilo del título */
+h1 {
+    text-align: center;
+    color: cornflowerblue;
+    font-size: 24px;
+}
+
+/* Selector de clase */
+.campo {
+    margin-bottom: 15px;
+}
+
+/* Etiquetas */
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+/* Campos de texto */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+/* Área de descripción */
+textarea {
+    resize: vertical;
+    height: 90px;
+}
+
+/* Sección de intereses */
+.intereses {
+    background-color: #f1f5f9;
+    padding: 12px;
+    border-radius: 5px;
+}
+
+.intereses label {
+    display: inline-block;
+    font-weight: normal;
+    margin: 5px;
+}
+
+/* Botón de registro */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: cornflowerblue;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Efecto al pasar el cursor */
+button:hover {
+    background-color: #173b5c;
+}
